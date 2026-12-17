@@ -171,10 +171,10 @@ echo "#include \"idirafter\"" | $chibicc -idirafter $tmp/dir1 -I$tmp/dir2 -E -xc
 check -idirafter
 
 # -fcommon
-echo 'int foo;' | $chibicc -S -o- -xc - | grep -q '\.comm foo'
+echo 'int foo;' | $chibicc -S -o- -xc - | grep -q '\common foo'
 check '-fcommon (default)'
 
-echo 'int foo;' | $chibicc -fcommon -S -o- -xc - | grep -q '\.comm foo'
+echo 'int foo;' | $chibicc -fcommon -S -o- -xc - | grep -q '\common foo'
 check '-fcommon'
 
 # -fno-common

@@ -1,4 +1,4 @@
-CFLAGS=-std=c11 -g -fno-common -Wall -Wno-switch
+CFLAGS=-std=c11 -g -fno-common -Wall -Wno-switch -no-pie
 
 SRCS=$(wildcard *.c)
 OBJS=$(SRCS:.c=.o)
